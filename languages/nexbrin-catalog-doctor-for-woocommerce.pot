@@ -1,0 +1,1352 @@
+# Copyright (C) 2026 Catalog Doctor
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nexbrin Catalog Doctor for WooCommerce 0.2.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/AI-Product-Feed-Manager-for-WooCommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-09T15:47:59+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: catalog-doctor\n"
+
+#. Plugin Name of the plugin
+#: catalog-doctor.php
+msgid "Catalog Doctor for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: catalog-doctor.php
+msgid "Product feed health and diagnostics for WooCommerce. Connect to the Catalog Doctor cloud service for advanced AI-powered analysis and monitoring."
+msgstr ""
+
+#. Author of the plugin
+#: catalog-doctor.php
+#: src/Admin/Menu.php:36
+#: src/Admin/Menu.php:37
+#: assets/src/App.js:58
+#: assets/src/pages/Dashboard.js:481
+msgid "Catalog Doctor"
+msgstr ""
+
+#. Author URI of the plugin
+#: catalog-doctor.php
+msgid "https://catalogdoctorforwoocommerce.com"
+msgstr ""
+
+#: src/Admin/Menu.php:51
+msgid "You do not have permission to access Catalog Doctor."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:152
+#: src/API/Cloud_Job_Service.php:237
+msgid "A cloud scan is already in progress for this store."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:228
+#: src/API/Sync_Service.php:87
+msgid "Connect Catalog Doctor before syncing catalog data."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:266
+msgid "Catalog Doctor could not start a cloud sync."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:310
+#: src/API/Cloud_Job_Service.php:496
+msgid "Cloud results do not match the scan this store is running."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:402
+msgid "The cloud scan timed out before Catalog Doctor finished. Sync the catalog again. Local scans are unaffected."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:441
+#: src/REST/Cloud_Job_Controller.php:278
+#: src/Security/Consent.php:43
+msgid "Catalog Doctor Cloud requires explicit consent before sending store or catalog data."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:447
+#: src/API/Sync_Service.php:153
+#: src/API/Sync_Service.php:238
+#: assets/src/pages/Dashboard.js:295
+msgid "Catalog sync failed."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:528
+msgid "Cloud scan limit reached. Local scans are unaffected."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:542
+msgid "Catalog Doctor could not start the cloud scan."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:685
+msgid "Cloud job id is missing or invalid."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:689
+#: src/API/Cloud_Job_Service.php:741
+msgid "Cloud job site id does not match this store."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:694
+msgid "Cloud job product id does not match Catalog Doctor."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:699
+msgid "Cloud job type is not a catalog refresh."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:704
+msgid "Cloud job trigger is missing or invalid."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:709
+msgid "Catalog Doctor only accepts a full catalog collect."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:737
+msgid "Cloud job id does not match the request."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:746
+msgid "Cloud job result status is missing or invalid."
+msgstr ""
+
+#: src/API/Cloud_Job_Service.php:750
+msgid "Cloud job issues are missing."
+msgstr ""
+
+#: src/API/Http_Client.php:253
+msgid "Catalog Doctor API URL is not configured."
+msgstr ""
+
+#: src/API/Http_Client.php:261
+msgid "Catalog Doctor Cloud requires HTTPS."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:48
+msgid "Thin product descriptions for shopping ads"
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:49
+msgid "Shopping feeds usually need more than a sentence so shoppers and ad systems understand the product."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:51
+msgid "Expand the description with materials, fit, and what is in the box."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:53
+msgid "Cloud analysis: these descriptions are too short for typical Merchant Center quality filters."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:72
+msgid "Brand is not in the product title"
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:73
+msgid "Retailers and shopping ads often expect the manufacturer name in the title."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:75
+msgid "Add the brand at the start of the title without stuffing keywords."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:77
+msgid "Cloud analysis: titles omit a brand that is already stored on the product."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:99
+msgid "GTIN is present but not a valid length"
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:100
+msgid "Shopping destinations expect GTIN values of 8, 12, 13, or 14 digits."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:102
+msgid "Correct the GTIN or clear it if the product has no identifier."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:104
+msgid "Cloud analysis: identifier values are the wrong length for GTIN/EAN/UPC."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:120
+msgid "Promotional language in titles"
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:121
+msgid "Google Shopping rejects titles that advertise deals instead of the product."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:123
+msgid "Move sale language to a description or a sale price field."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:125
+msgid "Cloud analysis: titles look promotional rather than descriptive."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:136
+msgid "Duplicate product titles"
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:137
+msgid "Identical titles make listings compete with each other in shopping feeds."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:139
+msgid "Make each title specific (size, material, or model)."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:141
+msgid "Cloud analysis: more than one product shares the same title."
+msgstr ""
+
+#: src/API/Mock/Analyzer.php:406
+msgid "Include material, size, and intended use."
+msgstr ""
+
+#: src/API/Mock/Plans.php:51
+msgid "Free"
+msgstr ""
+
+#: src/API/Mock/Plans.php:66
+msgid "Starter"
+msgstr ""
+
+#: src/API/Mock/Plans.php:81
+msgid "Growth"
+msgstr ""
+
+#: src/API/Mock/Plans.php:96
+#: assets/src/pages/Dashboard.js:27
+msgid "Cancelled"
+msgstr ""
+
+#: src/API/Mock_Client.php:327
+msgid "Sync the catalog to run a simulated cloud scan."
+msgstr ""
+
+#: src/API/Mock_Client.php:383
+msgid "That cloud analysis is no longer available for feedback."
+msgstr ""
+
+#: src/API/Mock_Client.php:390
+#: assets/src/components/AnalysisFeedback.js:104
+msgid "Thanks for the feedback. Local catalog checks are unchanged."
+msgstr ""
+
+#. translators: 1: product count, 2: plan product cap
+#: src/API/Mock_Client.php:677
+msgid "Cloud quota: %1$d synced products exceed the %2$d product limit on this simulated plan. Local scans still work."
+msgstr ""
+
+#. translators: %d: daily cloud scan cap
+#: src/API/Mock_Client.php:684
+msgid "Cloud quota: daily simulated cloud scans (%d) are used. Local scans still work."
+msgstr ""
+
+#: src/Auth/OAuth_Auth.php:24
+msgid "OAuth connection is not available in this version. Use pairing codes."
+msgstr ""
+
+#: src/Auth/Pairing_Auth.php:74
+msgid "Catalog Doctor cannot store connection secrets because WordPress salts are missing. Add AUTH_KEY and SECURE_AUTH_KEY, then try again."
+msgstr ""
+
+#: src/Auth/Pairing_Auth.php:82
+msgid "Disconnect Catalog Doctor before starting a new connection."
+msgstr ""
+
+#: src/Auth/Pairing_Auth.php:140
+#: src/Auth/Pairing_Auth.php:165
+msgid "That connection code expired. Start again."
+msgstr ""
+
+#: src/Auth/Pairing_Auth.php:176
+msgid "Catalog Doctor could not encrypt the store credential. Check AUTH_KEY and SECURE_AUTH_KEY, then pair again."
+msgstr ""
+
+#: src/Auth/Pairing_Auth.php:204
+msgid "Mock pairing is only available when the mock API is enabled."
+msgstr ""
+
+#: src/Diagnostics/Rules/Duplicate_Sku_Rule.php:39
+msgid "Duplicate SKUs"
+msgstr ""
+
+#: src/Diagnostics/Rules/Duplicate_Sku_Rule.php:46
+msgid "The same SKU is used on more than one product, which breaks unique identifiers in feeds."
+msgstr ""
+
+#: src/Diagnostics/Rules/Duplicate_Sku_Rule.php:60
+msgid "Give each product a unique SKU."
+msgstr ""
+
+#: src/Diagnostics/Rules/Hidden_Visibility_Rule.php:39
+msgid "Product is hidden from the catalog"
+msgstr ""
+
+#: src/Diagnostics/Rules/Hidden_Visibility_Rule.php:46
+msgid "Hidden visibility can block storefront discovery and some feed integrations."
+msgstr ""
+
+#: src/Diagnostics/Rules/Hidden_Visibility_Rule.php:60
+msgid "Set catalog visibility to “visible” for products you intend to advertise."
+msgstr ""
+
+#: src/Diagnostics/Rules/Incomplete_Variable_Product_Rule.php:39
+msgid "Variable product has no variations"
+msgstr ""
+
+#: src/Diagnostics/Rules/Incomplete_Variable_Product_Rule.php:46
+msgid "Variable products must have at least one variation to be sold or advertised."
+msgstr ""
+
+#: src/Diagnostics/Rules/Incomplete_Variable_Product_Rule.php:60
+msgid "Create variations with prices and attributes, or change the product type."
+msgstr ""
+
+#: src/Diagnostics/Rules/Invalid_Price_Rule.php:39
+msgid "Missing or invalid price"
+msgstr ""
+
+#: src/Diagnostics/Rules/Invalid_Price_Rule.php:46
+msgid "Products without a valid price cannot be sold or advertised correctly."
+msgstr ""
+
+#: src/Diagnostics/Rules/Invalid_Price_Rule.php:60
+msgid "Set a valid regular price greater than zero. Variable products must have priced variations."
+msgstr ""
+
+#: src/Diagnostics/Rules/Invalid_Url_Rule.php:39
+msgid "Invalid product URL"
+msgstr ""
+
+#: src/Diagnostics/Rules/Invalid_Url_Rule.php:46
+msgid "A product must have a valid HTTP(S) permalink for feed landing pages."
+msgstr ""
+
+#: src/Diagnostics/Rules/Invalid_Url_Rule.php:60
+msgid "Ensure the product is published with a valid permalink, and that the site URL uses HTTPS when possible."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Brand_Rule.php:39
+msgid "Missing brand"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Brand_Rule.php:46
+msgid "Brand is a recommended shopping-feed attribute and helps match products in Merchant Center."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Brand_Rule.php:60
+msgid "Set a brand using a product attribute, brand taxonomy, or common brand meta field."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Category_Rule.php:39
+msgid "Missing product category"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Category_Rule.php:46
+msgid "Products without a category are harder to organize and often map poorly to shopping taxonomies."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Category_Rule.php:60
+msgid "Assign at least one product category."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Description_Rule.php:39
+msgid "Missing product description"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Description_Rule.php:46
+msgid "Products without a description are often rejected or underperform in shopping feeds."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Description_Rule.php:60
+msgid "Add a full product description with material facts a shopper needs."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Gtin_Rule.php:41
+msgid "Missing GTIN"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Gtin_Rule.php:48
+msgid "Many shopping channels require a GTIN (UPC/EAN/ISBN) or an explicit identifier-exists exception."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Gtin_Rule.php:62
+msgid "Add a GTIN in WooCommerce’s global unique ID field, or in common GTIN/UPC/EAN meta used by your store."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Image_Rule.php:39
+msgid "Missing product image"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Image_Rule.php:46
+msgid "Shopping feeds typically require at least one valid product image."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Image_Rule.php:60
+msgid "Add a featured image with a publicly accessible URL."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Inventory_Rule.php:39
+msgid "Incomplete inventory data"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Inventory_Rule.php:46
+msgid "Products marked in stock with stock management enabled should have a quantity."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Inventory_Rule.php:60
+msgid "Enter a stock quantity, or disable stock management if you do not track inventory."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Short_Description_Rule.php:39
+msgid "Missing short description"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Short_Description_Rule.php:46
+msgid "A short description is useful for listings, excerpts, and some feed mappings."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Short_Description_Rule.php:60
+msgid "Add a concise short description summarizing the product."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Sku_Rule.php:39
+msgid "Missing SKU"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Sku_Rule.php:46
+msgid "SKUs help uniquely identify products in feeds, inventory, and Merchant Center."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Sku_Rule.php:60
+msgid "Assign a unique SKU to each product (and variation, where you sell them separately)."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Title_Rule.php:39
+msgid "Missing product title"
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Title_Rule.php:46
+msgid "Products without a title cannot be listed correctly in catalogs or shopping feeds."
+msgstr ""
+
+#: src/Diagnostics/Rules/Missing_Title_Rule.php:60
+msgid "Add a clear, unique product title to each affected product."
+msgstr ""
+
+#: src/Diagnostics/Rules/Out_Of_Stock_Rule.php:39
+msgid "Out of stock products"
+msgstr ""
+
+#: src/Diagnostics/Rules/Out_Of_Stock_Rule.php:46
+msgid "Out-of-stock products may be excluded or disapproved in shopping feeds until inventory is restored."
+msgstr ""
+
+#: src/Diagnostics/Rules/Out_Of_Stock_Rule.php:60
+msgid "Restock products you want advertised, or keep them excluded from the feed."
+msgstr ""
+
+#: src/Diagnostics/Rules/Sale_Price_Consistency_Rule.php:39
+msgid "Sale price is inconsistent"
+msgstr ""
+
+#: src/Diagnostics/Rules/Sale_Price_Consistency_Rule.php:46
+msgid "A sale price that is empty when expected, or greater than or equal to the regular price, will confuse shoppers and feeds."
+msgstr ""
+
+#: src/Diagnostics/Rules/Sale_Price_Consistency_Rule.php:60
+msgid "Ensure sale prices are numeric and lower than the regular price, or clear the sale price."
+msgstr ""
+
+#: src/Diagnostics/Rules/Unpublished_Product_Rule.php:39
+msgid "Product is not published"
+msgstr ""
+
+#: src/Diagnostics/Rules/Unpublished_Product_Rule.php:46
+msgid "Draft, pending, or private products will not appear correctly in most shopping feeds."
+msgstr ""
+
+#: src/Diagnostics/Rules/Unpublished_Product_Rule.php:60
+msgid "Publish products that should be advertised, or exclude them from your feed."
+msgstr ""
+
+#: src/Diagnostics/Rules/Variation_Attribute_Rule.php:47
+msgid "Variations missing attributes"
+msgstr ""
+
+#: src/Diagnostics/Rules/Variation_Attribute_Rule.php:54
+msgid "Each variation should define the attributes that distinguish it (size, color, and so on)."
+msgstr ""
+
+#: src/Diagnostics/Rules/Variation_Attribute_Rule.php:68
+msgid "Assign attribute values to every variation."
+msgstr ""
+
+#: src/Diagnostics/Rules/Variation_Price_Rule.php:39
+msgid "Variations missing prices"
+msgstr ""
+
+#: src/Diagnostics/Rules/Variation_Price_Rule.php:46
+msgid "A variable product cannot advertise variations that have no price."
+msgstr ""
+
+#: src/Diagnostics/Rules/Variation_Price_Rule.php:60
+msgid "Set a price on every variation you intend to sell."
+msgstr ""
+
+#: src/REST/Account_Controller.php:323
+msgid "Connect Catalog Doctor before sending analysis feedback."
+msgstr ""
+
+#: src/REST/Account_Controller.php:335
+msgid "Missing cloud analysis id."
+msgstr ""
+
+#: src/REST/Account_Controller.php:349
+msgid "Choose whether the analysis was helpful."
+msgstr ""
+
+#: src/REST/Account_Controller.php:361
+msgid "Choose a listed reason, or leave reasons empty."
+msgstr ""
+
+#: src/REST/Cloud_Job_Controller.php:150
+msgid "Too many cloud collect requests for this store."
+msgstr ""
+
+#: src/REST/Cloud_Job_Controller.php:274
+msgid "Catalog Doctor cloud callbacks require HTTPS."
+msgstr ""
+
+#: src/REST/Cloud_Job_Controller.php:283
+msgid "Connect Catalog Doctor before accepting a cloud scan."
+msgstr ""
+
+#: src/REST/Cloud_Job_Controller.php:300
+msgid "Catalog Doctor rejected the cloud callback signature."
+msgstr ""
+
+#: src/REST/Cloud_Job_Controller.php:306
+msgid "Catalog Doctor rejected a reused cloud callback."
+msgstr ""
+
+#: src/REST/Cloud_Job_Controller.php:396
+msgid "Cloud job body must be a JSON object."
+msgstr ""
+
+#: src/REST/Connection_Controller.php:148
+msgid "You must explicitly agree before Catalog Doctor can connect to the cloud service."
+msgstr ""
+
+#: src/REST/Connection_Controller.php:170
+msgid "Consent is required before connecting."
+msgstr ""
+
+#: src/REST/Controller.php:39
+msgid "You do not have permission to manage Catalog Doctor."
+msgstr ""
+
+#: src/REST/Fixes_Controller.php:154
+msgid "Connect Catalog Doctor to apply suggested edits."
+msgstr ""
+
+#: src/REST/Fixes_Controller.php:179
+msgid "That suggested edit is not in the latest Catalog Doctor Cloud result."
+msgstr ""
+
+#: src/REST/Settings_Controller.php:108
+msgid "Disconnect Catalog Doctor before changing the API URL."
+msgstr ""
+
+#: src/WooCommerce/Compatibility.php:52
+msgid "Catalog Doctor for WooCommerce requires WooCommerce to be installed and active. Local catalog diagnostics cannot run until WooCommerce is available."
+msgstr ""
+
+#: src/WooCommerce/Product_Fix_Service.php:97
+#: src/WooCommerce/Product_Fix_Service.php:110
+#: src/WooCommerce/Product_Fix_Service.php:150
+msgid "That product could not be found."
+msgstr ""
+
+#: src/WooCommerce/Product_Fix_Service.php:101
+#: src/WooCommerce/Product_Fix_Service.php:169
+msgid "This field cannot be edited from Catalog Doctor."
+msgstr ""
+
+#: src/WooCommerce/Product_Fix_Service.php:105
+msgid "The suggested edit is empty."
+msgstr ""
+
+#: src/WooCommerce/Product_Fix_Service.php:114
+msgid "You do not have permission to edit this product."
+msgstr ""
+
+#: src/WooCommerce/Product_Fix_Service.php:161
+msgid "This product changed before the edit was applied. Preview it again."
+msgstr ""
+
+#: assets/src/App.js:10
+#: assets/src/pages/Dashboard.js:510
+msgid "Catalog Health"
+msgstr ""
+
+#: assets/src/App.js:11
+#: assets/src/pages/Dashboard.js:579
+msgid "Connection"
+msgstr ""
+
+#: assets/src/App.js:12
+#: assets/src/pages/Settings.js:55
+msgid "Settings"
+msgstr ""
+
+#: assets/src/App.js:60
+msgid "Find product feed problems in WooCommerce. Local scans work without an account."
+msgstr ""
+
+#: assets/src/App.js:87
+msgid "Retry"
+msgstr ""
+
+#: assets/src/bootstrapRest.js:47
+msgid "Catalog Doctor needs a fresh admin session. Reload this page?"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:6
+msgid "Accurate"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:7
+msgid "Actionable"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:13
+msgid "Missing store context"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:17
+msgid "Incorrect conclusion"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:19
+msgid "Too generic"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:22
+msgid "Unsafe or misleading"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:98
+#: assets/src/components/AnalysisFeedback.js:114
+msgid "Could not send feedback."
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:122
+msgid "Was this analysis helpful?"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:124
+msgid "This rates the Catalog Doctor Cloud analysis shown above. It does not change your catalog, and skipping it does not disable local scans."
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:154
+msgid "Helpful"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:167
+msgid "Not helpful"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:174
+msgid "Optional reasons"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:200
+msgid "Optional comment"
+msgstr ""
+
+#. translators: 1: current comment length, 2: max length
+#: assets/src/components/AnalysisFeedback.js:220
+msgid "%1$d / %2$d characters."
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:224
+msgid "Do not include personal, customer, or order data."
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:238
+msgid "Sending…"
+msgstr ""
+
+#: assets/src/components/AnalysisFeedback.js:239
+msgid "Submit feedback"
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:42
+msgid "Optional Cloud services"
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:45
+msgid "Get a free Catalog Doctor Cloud analysis"
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:51
+msgid "Create or connect a free account for Cloud-enriched catalog insights. Available services and usage limits are provided by your Catalog Doctor account."
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:58
+#: assets/src/pages/Connection.js:237
+msgid "Cloud-enriched health and issue analysis"
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:64
+#: assets/src/pages/Connection.js:243
+msgid "Limited AI explanations on the free Cloud service"
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:70
+msgid "No payment card required to connect"
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:83
+#: assets/src/pages/Connection.js:323
+#: assets/src/pages/Dashboard.js:647
+msgid "Connect free"
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:90
+msgid "Not now"
+msgstr ""
+
+#: assets/src/components/CloudOnboarding.js:93
+msgid "Local scans always work without an account."
+msgstr ""
+
+#: assets/src/components/IssueList.js:6
+#: assets/src/pages/Dashboard.js:10
+msgid "Critical"
+msgstr ""
+
+#: assets/src/components/IssueList.js:7
+msgid "High"
+msgstr ""
+
+#: assets/src/components/IssueList.js:8
+msgid "Medium"
+msgstr ""
+
+#: assets/src/components/IssueList.js:9
+msgid "Low"
+msgstr ""
+
+#: assets/src/components/IssueList.js:10
+msgid "Info"
+msgstr ""
+
+#: assets/src/components/IssueList.js:111
+msgid "No issues found."
+msgstr ""
+
+#: assets/src/components/IssueList.js:125
+msgid "All"
+msgstr ""
+
+#: assets/src/components/IssueList.js:157
+msgid "All sources"
+msgstr ""
+
+#: assets/src/components/IssueList.js:170
+#: assets/src/components/IssueList.js:223
+#: assets/src/pages/Dashboard.js:454
+msgid "This store"
+msgstr ""
+
+#: assets/src/components/IssueList.js:183
+#: assets/src/components/IssueList.js:222
+msgid "Cloud"
+msgstr ""
+
+#: assets/src/components/IssueList.js:193
+#: assets/src/components/IssueList.js:194
+msgid "Search issues"
+msgstr ""
+
+#. translators: %d: number of affected products
+#: assets/src/components/IssueList.js:234
+msgid "%d affected product"
+msgid_plural "%d affected products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/components/IssueList.js:251
+msgid "Cloud diagnosis"
+msgstr ""
+
+#: assets/src/components/IssueList.js:262
+msgid "Suggested edit"
+msgstr ""
+
+#: assets/src/components/IssueList.js:280
+msgid "Hide products"
+msgstr ""
+
+#: assets/src/components/IssueList.js:284
+msgid "View products"
+msgstr ""
+
+#: assets/src/components/IssueList.js:302
+msgid "No issues match these filters."
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:149
+msgid "Search products, SKU, or ID"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:153
+msgid "Search affected products"
+msgstr ""
+
+#. translators: 1: first row, 2: last row, 3: total rows
+#: assets/src/components/IssueProductTable.js:162
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:170
+msgid "No products match this search."
+msgstr ""
+
+#. translators: %d: total affected products
+#: assets/src/components/IssueProductTable.js:180
+msgid "Showing the first %d products stored from this scan."
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:192
+msgid "Product"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:193
+msgid "SKU"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:194
+msgid "ID"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:195
+msgid "Action"
+msgstr ""
+
+#. translators: %d: product ID
+#: assets/src/components/IssueProductTable.js:210
+msgid "Product #%d"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:226
+msgid "Edit in WooCommerce"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:244
+msgid "Apply suggested edit"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:252
+msgid "Applied"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:263
+msgid "Current"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:275
+msgid "Suggested"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:303
+msgid "Applying…"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:307
+msgid "Confirm edit"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:322
+msgid "Cancel"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:345
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: current page, 2: total pages
+#: assets/src/components/IssueProductTable.js:350
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: assets/src/components/IssueProductTable.js:361
+msgid "Next"
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:6
+msgid "AI Diagnosis"
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:7
+msgid "Catalog Doctor Cloud can analyze these products and recommend safe fixes."
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:14
+msgid "AI Fix Suggestions"
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:15
+msgid "Cloud can return before/after previews for product name or description edits."
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:22
+msgid "Advanced Feed Monitoring"
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:23
+msgid "Automated monitoring so feed issues are caught after the first scan."
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:30
+msgid "Merchant Center Monitoring"
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:31
+msgid "Google Merchant Center diagnostics in Catalog Doctor Cloud."
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:43
+msgid "Cloud capabilities"
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:53
+msgid "Included in your Cloud plan"
+msgstr ""
+
+#: assets/src/components/PremiumFeatures.js:60
+msgid "Available in Catalog Doctor Cloud depending on your account."
+msgstr ""
+
+#: assets/src/pages/Connection.js:102
+msgid "Please review and accept the Cloud data consent before connecting."
+msgstr ""
+
+#: assets/src/pages/Connection.js:123
+#: assets/src/pages/Dashboard.js:588
+msgid "Connected"
+msgstr ""
+
+#: assets/src/pages/Connection.js:127
+#: assets/src/pages/Dashboard.js:599
+msgid "Plan:"
+msgstr ""
+
+#: assets/src/pages/Connection.js:132
+#: assets/src/pages/Dashboard.js:608
+msgid "Manage Account"
+msgstr ""
+
+#: assets/src/pages/Connection.js:141
+msgid "Disconnect"
+msgstr ""
+
+#: assets/src/pages/Connection.js:144
+msgid "Disconnecting stops cloud sync. Local scans keep working."
+msgstr ""
+
+#: assets/src/pages/Connection.js:151
+msgid "The last Catalog Doctor Cloud callback was rejected:"
+msgstr ""
+
+#: assets/src/pages/Connection.js:167
+msgid "Open Catalog Doctor and enter this code"
+msgstr ""
+
+#: assets/src/pages/Connection.js:180
+msgid "Connect"
+msgstr ""
+
+#: assets/src/pages/Connection.js:189
+msgid "I’ve confirmed in Catalog Doctor"
+msgstr ""
+
+#: assets/src/pages/Connection.js:202
+msgid "Simulate confirmation (development)"
+msgstr ""
+
+#: assets/src/pages/Connection.js:216
+msgid "Catalog Doctor could not read the saved connection. Connect again to replace it."
+msgstr ""
+
+#: assets/src/pages/Connection.js:224
+msgid "Catalog Doctor Cloud"
+msgstr ""
+
+#: assets/src/pages/Connection.js:227
+msgid "Get a free Cloud analysis"
+msgstr ""
+
+#: assets/src/pages/Connection.js:230
+msgid "Create or connect a free account for Cloud-enriched catalog insights. No payment card is required to connect."
+msgstr ""
+
+#: assets/src/pages/Connection.js:249
+msgid "Optional advanced services when available to your account"
+msgstr ""
+
+#: assets/src/pages/Connection.js:257
+msgid "Prefer not to connect?"
+msgstr ""
+
+#: assets/src/pages/Connection.js:259
+msgid "You can leave this screen. Local scans remain free and continue working without an account."
+msgstr ""
+
+#: assets/src/pages/Connection.js:266
+msgid "Connect your store"
+msgstr ""
+
+#: assets/src/pages/Connection.js:268
+msgid "If you connect, this store talks to api.catalogdoctorforwoocommerce.com and app.catalogdoctorforwoocommerce.com. Pairing sends store URL, store name, site UUID, and REST callback base. Status polling receives a store token and callback secret. Catalog sync may send product IDs, SKUs, names, descriptions, short descriptions, prices, currency, stock, type, status, visibility, categories, attributes, variations, image URLs, product URLs, GTIN, brand, and last modified. Cloud job calls use job ids and counts. Account, entitlements, and usage may be fetched. Optional feedback sends helpful flag, allow-listed reasons, a short comment, site UUID, and analysis job id. Disconnect revokes the store token."
+msgstr ""
+
+#: assets/src/pages/Connection.js:274
+msgid "After you connect, Catalog Doctor Cloud may call this site over HTTPS (signed collect and results). Customer passwords, payment details, and unnecessary customer or order data are not sent."
+msgstr ""
+
+#: assets/src/pages/Connection.js:292
+msgid "I consent to connecting this store and sending the listed catalog data to Catalog Doctor Cloud for analysis."
+msgstr ""
+
+#: assets/src/pages/Connection.js:304
+msgid "Privacy Policy"
+msgstr ""
+
+#: assets/src/pages/Connection.js:312
+msgid "Terms of Service"
+msgstr ""
+
+#: assets/src/pages/Connection.js:322
+msgid "Starting connection…"
+msgstr ""
+
+#: assets/src/pages/Connection.js:326
+msgid "You will finish registration or sign in on Catalog Doctor Cloud. Disconnect anytime."
+msgstr ""
+
+#: assets/src/pages/Connection.js:338
+msgid "Cloud connection"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:11
+msgid "Poor"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:12
+msgid "Needs attention"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:13
+msgid "Good"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:14
+msgid "Excellent"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:15
+#: assets/src/pages/Dashboard.js:150
+msgid "No products"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:19
+msgid "Accepted"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:20
+msgid "Sending catalog"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:21
+msgid "Analyzing"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:22
+msgid "Delivering results"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:23
+#: assets/src/pages/Dashboard.js:668
+msgid "Completed"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:24
+msgid "Failed"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:25
+msgid "Cloud limit reached"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:26
+msgid "Expired"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:28
+msgid "Store unreachable"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:59
+msgid "The local scan did not finish."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:67
+msgid "The local scan is still running. Refresh this page to see the result."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:306
+msgid "Catalog synced. Waiting for Catalog Doctor analysis…"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:318
+msgid "Cloud scan did not finish. Local scans still work."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:369
+msgid "Suggested edit applied to this product."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:383
+msgid "Scanning your catalog…"
+msgstr ""
+
+#. translators: %d: number of products scanned
+#: assets/src/pages/Dashboard.js:404
+msgid "Scan complete. %d product scanned."
+msgid_plural "Scan complete. %d products scanned."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/pages/Dashboard.js:430
+msgid "Syncing catalog to Catalog Doctor…"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:438
+msgid "Catalog synced. Analysis is still running and will show here when it finishes."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:442
+msgid "Catalog synced."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:460
+msgid "Local checks: price, image, GTIN, visibility, and similar. These stay available without an account."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:464
+msgid "Local catalog health from price, image, GTIN, visibility, and similar checks. Connect Catalog Doctor to see shopping-feed quality and suggested edits."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:472
+msgid "Run a free local scan to see a health score from your real WooCommerce catalog."
+msgstr ""
+
+#. translators: %d: remaining shopping-feed findings
+#: assets/src/pages/Dashboard.js:487
+msgid "%d shopping-feed finding remaining. This score updates when you apply Catalog Doctor suggested edits."
+msgid_plural "%d shopping-feed findings remaining. This score updates when you apply Catalog Doctor suggested edits."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/pages/Dashboard.js:499
+msgid "Sync the catalog to see Catalog Doctor shopping-feed quality."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:531
+msgid "Scanning…"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:532
+msgid "Run Free Scan"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:582
+msgid "Checking connection…"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:591
+msgid "Account:"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:595
+msgid "Store:"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:619
+msgid "Syncing…"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:620
+msgid "Sync catalog"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:625
+msgid "Last cloud sync:"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:637
+msgid "Optional Cloud services are not connected."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:650
+msgid "Local scans work without an account."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:661
+msgid "Last local scan"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:664
+msgid "products scanned"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:675
+msgid "critical issues"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:679
+msgid "warnings"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:683
+msgid "opportunities"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:691
+msgid "Cloud usage"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:693
+msgid "Products (cloud):"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:700
+msgid "Daily cloud scans:"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:708
+msgid "AI credits:"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:711
+msgid "plan includes"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:716
+msgid "mo"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:722
+msgid "About 1 credit per"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:724
+msgid "tokens on platform AI (BYOK does not use credits)."
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:738
+msgid "Issues"
+msgstr ""
+
+#: assets/src/pages/Dashboard.js:740
+msgid "Filter by severity, then open a card to see the affected products."
+msgstr ""
+
+#: assets/src/pages/Settings.js:28
+msgid "Loading…"
+msgstr ""
+
+#: assets/src/pages/Settings.js:58
+msgid "The API URL can be changed on this debug site by an administrator. Disconnect before changing it. Production uses the CATALOG_DOCTOR_API_BASE_URL constant."
+msgstr ""
+
+#: assets/src/pages/Settings.js:62
+msgid "The API URL is set with the CATALOG_DOCTOR_API_BASE_URL constant or the catalog_doctor_api_base_url filter."
+msgstr ""
+
+#: assets/src/pages/Settings.js:71
+msgid "Saved."
+msgstr ""
+
+#: assets/src/pages/Settings.js:74
+msgid "API base URL"
+msgstr ""
+
+#: assets/src/pages/Settings.js:90
+msgid "Catalog Doctor app URL"
+msgstr ""
+
+#: assets/src/pages/Settings.js:100
+msgid "Privacy Policy URL"
+msgstr ""
+
+#: assets/src/pages/Settings.js:109
+msgid "Terms of Service URL"
+msgstr ""
+
+#: assets/src/pages/Settings.js:118
+msgid "App, Privacy Policy, and Terms URLs are fixed by the plugin (filters: catalog_doctor_app_url, catalog_doctor_privacy_policy_url, catalog_doctor_terms_url)."
+msgstr ""
+
+#: assets/src/pages/Settings.js:139
+msgid "Include draft, pending, and private products in Catalog Doctor Cloud sync (off by default)"
+msgstr ""
+
+#: assets/src/pages/Settings.js:163
+msgid "Use mock API when no API URL is set (WP_DEBUG only)"
+msgstr ""
+
+#: assets/src/pages/Settings.js:174
+msgid "Simulated cloud plan (debug)"
+msgstr ""
+
+#: assets/src/pages/Settings.js:190
+msgid "Free (100-product cloud quota)"
+msgstr ""
+
+#: assets/src/pages/Settings.js:196
+msgid "Starter (AI diagnosis + fixes)"
+msgstr ""
+
+#: assets/src/pages/Settings.js:202
+msgid "Growth (monitoring + Merchant Center)"
+msgstr ""
+
+#: assets/src/pages/Settings.js:208
+msgid "Cancelled (free entitlements, still connected)"
+msgstr ""
+
+#: assets/src/pages/Settings.js:216
+msgid "This switch only changes what the mock SaaS returns. Local scans never lock. Save, then reconnect or refresh Catalog Health."
+msgstr ""
+
+#: assets/src/pages/Settings.js:228
+msgid "Save settings"
+msgstr ""

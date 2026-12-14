@@ -1,0 +1,6 @@
+/* Fallback styles if the built bundle CSS is missing. */
+.catalog-doctor-wrap #catalog-doctor-admin:empty::before {
+	content: "Catalog Doctor admin assets are not built. Run npm install && npm run build.";
+	display: block;
+	margin-top: 16px;
+}
