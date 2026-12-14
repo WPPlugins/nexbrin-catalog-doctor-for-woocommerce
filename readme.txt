@@ -179,12 +179,10 @@ First public release. Activate WooCommerce, then run a free local scan from WooC
 
 This plugin can optionally connect to **Catalog Doctor Cloud**, operated by Nexbrin. Local scans and local diagnostics work without an account and without contacting any external service.
 
-When you explicitly consent and connect, the plugin sends HTTPS requests to Catalog Doctor Cloud hosts chosen from the site environment (or a constant override):
+When you explicitly consent and connect, the plugin sends HTTPS requests to Catalog Doctor Cloud:
 
-* Production API: https://api.catalogdoctorforwoocommerce.com
-* Staging API (when `WP_ENVIRONMENT_TYPE` is `staging`, `local`, or `development`): https://staging-api.catalogdoctorforwoocommerce.com
-* Production merchant app / pairing: https://app.catalogdoctorforwoocommerce.com
-* Staging merchant app (same environment rule): https://staging-app.catalogdoctorforwoocommerce.com
+* API: https://api.catalogdoctorforwoocommerce.com
+* Merchant app / pairing: https://app.catalogdoctorforwoocommerce.com
 
 Those hosts appear as read-only values under Settings. Merchants do not need to type them. No store data is sent until you check consent and choose Connect.
 
